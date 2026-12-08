@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://onestop-solution-dulw.onrender.com/sitemap.xml
